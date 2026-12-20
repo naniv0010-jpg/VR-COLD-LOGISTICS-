@@ -1,0 +1,6 @@
+{
+  "name": "VR Cold Logistics",
+  "description": "Cold storage and refrigerated vehicles in Bangalore for local and outstation delivery of chilled and frozen goods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
